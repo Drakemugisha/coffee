@@ -1,13 +1,13 @@
 :root {
-  --espresso: #1c1410;
-  --walnut: #3e2b22;
-  --umber: #7a4b32;
-  --cream: #f4eee2;
-  --sand: #e4d4bb;
-  --gold: #b4894f;
-  --gold-soft: rgba(180, 137, 79, 0.35);
-  --line: rgba(28, 20, 16, 0.12);
-  --line-inv: rgba(244, 238, 226, 0.14);
+  --black: #0a0a0a;
+  --charcoal: #161616;
+  --white: #ffffff;
+  --mist: #e9e7e4;
+  --coffee: #7a4b32;
+  --coffee-light: #b07a52;
+  --coffee-soft: rgba(176, 122, 82, 0.35);
+  --line: rgba(10, 10, 10, 0.12);
+  --line-inv: rgba(255, 255, 255, 0.16);
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
@@ -32,8 +32,8 @@ html {
 }
 
 body {
-  background: var(--cream);
-  color: var(--espresso);
+  background: var(--white);
+  color: var(--black);
   font-family: "Manrope", sans-serif;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
@@ -53,10 +53,10 @@ h3,
   font-size: 11px;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--umber);
+  color: var(--coffee);
 }
 .eyebrow.on-dark {
-  color: var(--gold);
+  color: var(--coffee-light);
 }
 
 .mono {
@@ -64,8 +64,8 @@ h3,
 }
 
 ::selection {
-  background: var(--gold);
-  color: var(--espresso);
+  background: var(--coffee-light);
+  color: var(--black);
 }
 
 a {
@@ -88,7 +88,7 @@ a {
 a:focus-visible,
 button:focus-visible,
 input:focus-visible {
-  outline: 2px solid var(--gold);
+  outline: 2px solid var(--coffee-light);
   outline-offset: 3px;
   border-radius: 2px;
 }
@@ -121,7 +121,7 @@ input:focus-visible {
   align-items: center;
   justify-content: space-between;
   padding: 26px 6vw;
-  background: var(--espresso);
+  background: var(--black);
   mix-blend-mode: normal;
   transition: padding 0.4s var(--ease);
 }
@@ -133,7 +133,7 @@ input:focus-visible {
   font-size: 20px;
   font-weight: 600;
   letter-spacing: 0.01em;
-  color: var(--cream);
+  color: var(--white);
 }
 .nav img.logo {
   width: 120px;
@@ -146,7 +146,7 @@ input:focus-visible {
 }
 .nav-links a {
   font-size: 13px;
-  color: var(--sand);
+  color: var(--mist);
   opacity: 0.85;
   letter-spacing: 0.02em;
   position: relative;
@@ -159,7 +159,7 @@ input:focus-visible {
   bottom: 0;
   width: 0;
   height: 1px;
-  background: var(--sand);
+  background: var(--mist);
   transition: width 0.35s var(--ease);
 }
 .nav-links a:hover::after {
@@ -167,7 +167,7 @@ input:focus-visible {
 }
 .nav-cta {
   font-size: 13px;
-  color: var(--sand);
+  color: var(--mist);
   border: 1px solid var(--line-inv);
   padding: 10px 20px;
   border-radius: 100px;
@@ -177,12 +177,12 @@ input:focus-visible {
     color 0.3s var(--ease);
 }
 .nav-cta:hover {
-  background: var(--gold);
-  color: var(--espresso);
+  background: var(--coffee-light);
+  color: var(--black);
 }
 .nav-toggle {
   display: none;
-  color: var(--sand);
+  color: var(--mist);
   background: none;
   border: none;
   font-size: 13px;
@@ -204,8 +204,8 @@ input:focus-visible {
   align-items: center;
   background: radial-gradient(
     120% 90% at 50% 20%,
-    #2a1c15 0%,
-    var(--espresso) 60%
+    #1a1a1a 0%,
+    var(--black) 60%
   );
   overflow: hidden;
 }
@@ -234,37 +234,37 @@ input:focus-visible {
   cursor: grab;
 }
 .hero-copy-left {
-  color: var(--sand);
+  color: var(--mist);
 }
 .hero-copy-right {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
   text-align: right;
-  color: var(--sand);
+  color: var(--mist);
 }
 .hero-eyebrow {
   font-family: "IBM Plex Mono", monospace;
   font-size: 11px;
   letter-spacing: 0.2em;
-  color: var(--gold);
+  color: var(--coffee-light);
   margin-bottom: 22px;
 }
 .hero-h {
   font-size: clamp(2.4rem, 5.4vw, 4.6rem);
   line-height: 0.98;
-  color: var(--cream);
+  color: var(--white);
 }
 .hero-h em {
   font-style: italic;
-  color: var(--gold);
+  color: var(--coffee-light);
   font-weight: 400;
   font-size: 0.5em;
 }
 .hero-sub {
   font-size: 15px;
   line-height: 1.7;
-  color: var(--sand);
+  color: var(--mist);
   opacity: 0.82;
   max-width: 280px;
   margin-top: 26px;
@@ -302,28 +302,28 @@ input:focus-visible {
     box-shadow 0.25s var(--ease);
 }
 .btn-primary {
-  background: var(--gold);
-  color: var(--espresso);
-  box-shadow: 0 8px 24px -8px rgba(180, 137, 79, 0.6);
+  background: var(--coffee-light);
+  color: var(--black);
+  box-shadow: 0 8px 24px -8px rgba(176, 122, 82, 0.6);
 }
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 14px 30px -8px rgba(180, 137, 79, 0.75);
+  box-shadow: 0 14px 30px -8px rgba(176, 122, 82, 0.75);
 }
 .btn-ghost {
   background: transparent;
-  color: var(--cream);
+  color: var(--white);
   border: 1px solid var(--line-inv);
 }
 .btn-ghost:hover {
   transform: translateY(-2px);
-  border-color: var(--gold);
-  color: var(--gold);
+  border-color: var(--coffee-light);
+  color: var(--coffee-light);
 }
 .btn-dark {
-  background: var(--espresso);
-  color: var(--cream);
-  box-shadow: 0 8px 22px -10px rgba(28, 20, 16, 0.5);
+  background: var(--black);
+  color: var(--white);
+  box-shadow: 0 8px 22px -10px rgba(10, 10, 10, 0.5);
 }
 .btn-dark:hover {
   transform: translateY(-2px);
@@ -338,14 +338,14 @@ input:focus-visible {
   flex-direction: column;
   align-items: center;
   gap: 10px;
-  color: var(--sand);
+  color: var(--mist);
   opacity: 0.55;
   z-index: 2;
 }
 .scroll-cue .line {
   width: 1px;
   height: 34px;
-  background: linear-gradient(var(--gold), transparent);
+  background: linear-gradient(var(--coffee-light), transparent);
   animation: cueMove 2.2s ease-in-out infinite;
 }
 @keyframes cueMove {
@@ -394,8 +394,8 @@ input:focus-visible {
 
 /* ---------- marquee ---------- */
 .marquee-wrap {
-  background: var(--espresso);
-  color: var(--sand);
+  background: var(--black);
+  color: var(--mist);
   overflow: hidden;
   padding: 16px 0;
   border-top: 1px solid var(--line-inv);
@@ -417,7 +417,7 @@ input:focus-visible {
 .marquee span::after {
   content: "—";
   margin-left: 28px;
-  color: var(--gold);
+  color: var(--coffee-light);
 }
 @keyframes scroll {
   from {
@@ -458,9 +458,9 @@ section {
   border-radius: 6px;
   background: linear-gradient(
     120deg,
-    var(--sand) 0%,
-    #efe3cc 40%,
-    var(--sand) 80%
+    var(--mist) 0%,
+    #f3f2f0 40%,
+    var(--mist) 80%
   );
   background-size: 200% 100%;
   animation: shimmer 2.4s ease-in-out infinite;
@@ -471,7 +471,7 @@ section {
   padding-top: var(--ar, 125%);
 }
 .img-frame.dark {
-  background: linear-gradient(120deg, #2a1d16 0%, #3a271d 40%, #2a1d16 80%);
+  background: linear-gradient(120deg, #161616 0%, #242424 40%, #161616 80%);
 }
 .img-frame img {
   position: absolute;
@@ -497,7 +497,7 @@ section {
   font-family: "IBM Plex Mono", monospace;
   font-size: 10px;
   letter-spacing: 0.1em;
-  color: var(--walnut);
+  color: var(--charcoal);
   opacity: 0.45;
   text-transform: uppercase;
 }
@@ -515,7 +515,7 @@ section {
 
 /* ---------- products ---------- */
 .products {
-  background: var(--cream);
+  background: var(--white);
 }
 .process.section-pad {
   padding-bottom: 80px;
@@ -547,7 +547,7 @@ section {
 .product-desc {
   font-size: 15px;
   line-height: 1.75;
-  color: var(--walnut);
+  color: var(--charcoal);
   opacity: 0.85;
   max-width: 420px;
 }
@@ -563,11 +563,33 @@ section {
   font-size: 10px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--umber);
+  color: var(--coffee);
 }
 .spec-val {
   font-size: 14px;
   margin-top: 5px;
+}
+.spec-wide {
+  grid-column: 1 / -1;
+}
+.brew-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 30px;
+  list-style: none;
+  margin-top: 12px;
+}
+.brew-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+.brew-icon {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  color: var(--coffee);
 }
 .product-price {
   display: flex;
@@ -581,7 +603,7 @@ section {
 }
 .product-price .cur {
   font-size: 12px;
-  color: var(--umber);
+  color: var(--coffee);
   font-family: "IBM Plex Mono", monospace;
 }
 @media (max-width: 860px) {
@@ -606,11 +628,11 @@ section {
 
 /* ---------- story ---------- */
 .story {
-  background: var(--walnut);
-  color: var(--sand);
+  background: var(--charcoal);
+  color: var(--mist);
 }
 .story .section-head h2 {
-  color: var(--cream);
+  color: var(--white);
 }
 .story-row {
   display: grid;
@@ -626,12 +648,12 @@ section {
   --ar: 120%;
 }
 .story-eyebrow {
-  color: var(--gold);
+  color: var(--coffee-light);
 }
 .story-title {
   font-size: clamp(1.5rem, 2.6vw, 2.1rem);
   margin: 14px 0 18px;
-  color: var(--cream);
+  color: var(--white);
 }
 .story-text {
   font-size: 15px;
@@ -640,14 +662,14 @@ section {
   max-width: 440px;
 }
 .quote-block {
-  border-left: 2px solid var(--gold);
+  border-left: 2px solid var(--coffee-light);
   padding-left: 26px;
   margin: 70px 0;
   font-family: "Fraunces", serif;
   font-style: italic;
   font-size: clamp(1.3rem, 2.4vw, 1.9rem);
   line-height: 1.5;
-  color: var(--cream);
+  color: var(--white);
   max-width: 820px;
 }
 .quote-block cite {
@@ -657,7 +679,7 @@ section {
   font-family: "IBM Plex Mono", monospace;
   font-size: 12px;
   letter-spacing: 0.08em;
-  color: var(--gold);
+  color: var(--coffee-light);
   opacity: 0.8;
 }
 @media (max-width: 860px) {
@@ -673,7 +695,7 @@ section {
 
 /* ---------- process timeline ---------- */
 .process {
-  background: var(--cream);
+  background: var(--white);
 }
 .process-list {
   display: grid;
@@ -684,7 +706,7 @@ section {
   margin-top: 20px;
 }
 .process-item {
-  background: var(--cream);
+  background: var(--white);
   padding: 34px 22px;
   min-height: 220px;
   display: flex;
@@ -693,12 +715,12 @@ section {
   transition: background 0.4s var(--ease);
 }
 .process-item:hover {
-  background: var(--sand);
+  background: var(--mist);
 }
 .process-num {
   font-family: "IBM Plex Mono", monospace;
   font-size: 12px;
-  color: var(--gold);
+  color: var(--coffee-light);
 }
 .process-title {
   font-family: "Fraunces", serif;
@@ -708,7 +730,7 @@ section {
 .process-desc {
   font-size: 13px;
   line-height: 1.6;
-  color: var(--walnut);
+  color: var(--charcoal);
   opacity: 0.8;
 }
 @media (max-width: 860px) {
@@ -719,14 +741,14 @@ section {
 
 /* ---------- order ---------- */
 .order {
-  background: var(--espresso);
-  color: var(--cream);
+  background: var(--black);
+  color: var(--white);
 }
 .order .section-head h2 {
-  color: var(--cream);
+  color: var(--white);
 }
 .order-card {
-  background: rgba(244, 238, 226, 0.05);
+  background: rgba(255, 255, 255, 0.05);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border: 1px solid var(--line-inv);
@@ -752,8 +774,8 @@ section {
   background: transparent;
 }
 .order-opt.active {
-  border-color: var(--cream);
-  background: rgba(180, 137, 79, 0.09);
+  border-color: var(--white);
+  background: rgba(176, 122, 82, 0.09);
 }
 .order-opt .name {
   font-family: "Fraunces", serif;
@@ -763,7 +785,7 @@ section {
 .order-opt .p {
   font-family: "IBM Plex Mono", monospace;
   font-size: 12px;
-  color: var(--cream);
+  color: var(--white);
   margin-top: 8px;
 }
 .qty-row {
@@ -790,14 +812,14 @@ section {
   border-radius: 50%;
   border: 1px solid var(--line-inv);
   background: transparent;
-  color: var(--cream);
+  color: var(--white);
   font-size: 16px;
   cursor: pointer;
   transition: all 0.25s var(--ease);
 }
 .stepper button:hover {
-  border-color: var(--gold);
-  color: var(--gold);
+  border-color: var(--coffee-light);
+  color: var(--coffee-light);
 }
 .stepper .qn {
   font-family: "IBM Plex Mono", monospace;
@@ -817,7 +839,7 @@ section {
 
 /* ---------- contact ---------- */
 .contact {
-  background: var(--cream);
+  background: var(--white);
 }
 .contact-grid {
   display: grid;
@@ -838,14 +860,14 @@ section {
   width: 36px;
   height: 36px;
   flex-shrink: 0;
-  color: var(--gold);
+  color: var(--coffee-light);
 }
 .contact-label {
   font-size: 11px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   font-family: "IBM Plex Mono", monospace;
-  color: var(--umber);
+  color: var(--coffee);
 }
 .contact-val {
   font-family: "Fraunces", serif;
@@ -866,7 +888,7 @@ section {
   padding: 14px 0 10px;
   font-family: "Manrope", sans-serif;
   font-size: 15px;
-  color: var(--espresso);
+  color: var(--black);
   transition: border-color 0.3s var(--ease);
 }
 .field textarea {
@@ -878,7 +900,7 @@ section {
   left: 0;
   top: 14px;
   font-size: 15px;
-  color: var(--umber);
+  color: var(--coffee);
   opacity: 0.6;
   pointer-events: none;
   transition: all 0.25s var(--ease);
@@ -886,7 +908,7 @@ section {
 .field input:focus,
 .field textarea:focus {
   outline: none;
-  border-color: var(--gold);
+  border-color: var(--coffee-light);
 }
 .field input:focus ~ label,
 .field input:not(:placeholder-shown) ~ label,
@@ -895,7 +917,7 @@ section {
   top: -12px;
   font-size: 11px;
   letter-spacing: 0.06em;
-  color: var(--gold);
+  color: var(--coffee-light);
   opacity: 1;
 }
 @media (max-width: 860px) {
@@ -906,8 +928,8 @@ section {
 
 /* ---------- footer ---------- */
 footer {
-  background: var(--espresso);
-  color: var(--sand);
+  background: var(--black);
+  color: var(--mist);
   padding: 100px 0 40px;
 }
 .footer-top {
@@ -920,7 +942,7 @@ footer {
 .footer-brand {
   font-family: "Fraunces", serif;
   font-size: 2rem;
-  color: var(--cream);
+  color: var(--white);
   max-width: 340px;
   line-height: 1.3;
 }
@@ -929,7 +951,7 @@ footer {
   font-size: 11px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--coffee-light);
   margin-bottom: 18px;
 }
 .footer-col a {
@@ -943,7 +965,7 @@ footer {
 }
 .footer-col a:hover {
   opacity: 1;
-  color: var(--gold);
+  color: var(--coffee-light);
 }
 .footer-bottom {
   display: flex;
