@@ -485,6 +485,11 @@ section {
     opacity 1s var(--ease),
     transform 1.2s var(--ease);
 }
+.img-frame.contain img {
+  object-fit: contain;
+  padding: 8%;
+  box-sizing: border-box;
+}
 .img-frame img.loaded {
   opacity: 1;
   transform: scale(1);
